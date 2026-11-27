@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonica</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">♫ Sonica</div>
+    <div id="status" class="status">Conectando...</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">TU MÚSICA · TU PLATAFORMA</p>
+        <h1>Descubre, organiza y reproduce tu música.</h1>
+        <p>Primera versión funcional conectada a MySQL.</p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Biblioteca</h2>
+        <button onclick="cargarCanciones()">Actualizar canciones</button>
+        <div id="songs" class="list"></div>
+      </article>
+
+      <article class="card">
+        <h2>Agregar canción</h2>
+        <form id="songForm">
+          <input name="titulo" placeholder="Título" required>
+          <input name="artista_id" type="number" placeholder="ID del artista (opcional)">
+          <input name="genero" placeholder="Género">
+          <input name="audio_url" placeholder="URL de audio">
+          <button>Guardar canción</button>
+        </form>
+        <p id="message"></p>
+      </article>
+
+      <article class="card">
+        <h2>Artistas</h2>
+        <button onclick="cargarArtistas()">Actualizar artistas</button>
+        <div id="artists" class="list"></div>
+      </article>
+
+      <article class="card">
+        <h2>Playlists</h2>
+        <button onclick="cargarPlaylists()">Actualizar playlists</button>
+        <div id="playlists" class="list"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer>Sonica 1.0 · Node.js · Express · MySQL</footer>
+  <script src="app.js"></script>
+</body>
+</html>
