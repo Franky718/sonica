@@ -5,6 +5,9 @@
 dist/
 build/
 out/
+Library/
+Temp/
+Logs/
 __pycache__/
 venv/
 *.log
